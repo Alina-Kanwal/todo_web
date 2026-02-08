@@ -1,0 +1,9 @@
+Give me solution 
+C:\Users\a\Desktop\quarter_4\phase_2_finall> git add .
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'BACKEND_FRONTEND_CONNECTION.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'DEPLOYMENT_GUIDE.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'GITHUB_SETUP.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'VERCEL_DEPLOYMENT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/vercel.json', LF will be replaced by CRLF the next time Git touches it

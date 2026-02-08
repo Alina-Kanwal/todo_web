@@ -59,7 +59,6 @@ testem.log
 *.swo
 *~
 .DS_Store
-Thumbs.db
 
 # OS
 .DS_Store
@@ -81,6 +80,10 @@ yarn-error.log*
 # Database
 *.db
 *.db-journal
+todo_app.db
+todo_app.db-shm
+todo_app.db-wal
+db.sqlite
 
 # Backend specific
 todo_app.db
@@ -92,3 +95,21 @@ db.sqlite
 
 # Windows reserved names
 nul
+
+# Sensitive files
+*.key
+*.pem
+*.crt
+*.cert
+*.secret
+*.token
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db

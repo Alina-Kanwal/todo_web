@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "public": false,
+  "github": {
+    "enabled": true,
+    "autoJobCancelation": true
+  },
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install"
+}

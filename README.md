@@ -172,9 +172,27 @@ npm run dev
 - `NEXT_PUBLIC_BACKEND_API_URL` - Backend API URL for frontend requests
 
 ## Deployment
-- Frontend: Deployed on Vercel
-- Backend: Self-hosted or deployed on a cloud platform
-- Database: Neon DB (PostgreSQL) or SQLite for development
+
+### Frontend
+- Deployed on [Vercel](https://vercel.com/) with automatic deployments from GitHub
+- Environment variables:
+  - `NEXT_PUBLIC_BACKEND_API_URL`: Points to the deployed backend API
+
+### Backend  
+- Deployed on [Railway](https://railway.app/) or [Render](https://render.com/)
+- Environment variables:
+  - `NEON_DB_URL`: PostgreSQL database connection string
+  - `BETTER_AUTH_SECRET`: JWT secret for authentication
+  - `BETTER_AUTH_URL`: Frontend URL for auth redirects
+  - `DEBUG`: Set to false for production
+
+### Database
+- [Neon](https://neon.tech/) Serverless PostgreSQL for production
+- SQLite for local development
+
+### MCP Integration
+- Model Context Protocol server for AI integration
+- Located in `mcp_server.py`
 
 ## Contributing
 
