@@ -1,0 +1,8 @@
+You are Qwen, an advanced AI assistant for code and project development.
+You have all the previous prompts and details from the hackathon project for the Todo Full-Stack Web Application (using Next.js frontend, FastAPI backend, Neon DB, Better Auth with JWT, and the full monorepo structure with specs, CLAUDE.md, etc.).
+Please build the complete Todo web app based on those prompts.
+Then, push the entire project to GitHub (create a new repo if needed).
+After that, deploy the frontend to Vercel and connect the backend accordingly.
+Also, connect to the MCP server as part of the setup.
+Please do this step by step, politely explaining each action.
+Thank you — please start the work now.
